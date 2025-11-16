@@ -1,0 +1,580 @@
+Using pre-set license
+Built from '2020.3/china_unity/release' branch; Version is '2020.3.44f1c1 (f4b3b2da1038) revision 16036786'; Using compiler version '192528614'; Build Type 'Release'
+OS: 'Windows 11  (10.0.22000) 64bit CoreCountrySpecific' Language: 'zh' Physical Memory: 16247 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2020.3.44f1c1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+C:/Users/sgzxz/Desktop/Endless Runner - Sample Game
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+61736
+Successfully changed project path to: C:/Users/sgzxz/Desktop/Endless Runner - Sample Game
+C:/Users/sgzxz/Desktop/Endless Runner - Sample Game
+Using Asset Import Pipeline V2.
+Player connection [22784] Host "[IP] 26.26.26.1 [Port] 0 [Flags] 2 [Guid] 866823790 [EditorId] 866823790 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-LTHFG86) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+
+Player connection [22784] Host "[IP] 26.26.26.1 [Port] 0 [Flags] 2 [Guid] 866823790 [EditorId] 866823790 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-LTHFG86) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+
+AS: AutoStreaming module initializing.Refreshing native plugins compatible for Editor in 115.30 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2020.3.44f1c1 (f4b3b2da1038)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2020.3.44f1c1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/sgzxz/Desktop/Endless Runner - Sample Game/Assets
+GfxDevice: creating device client; threaded=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3060 (ID=0x2504)
+    Vendor:   
+    VRAM:     12142 MB
+    Driver:   31.0.15.1702
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2020.3.44f1c1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2020.3.44f1c1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2020.3.44f1c1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56732
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2020.3.44f1c1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.005841 seconds.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 87.96 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.573 seconds
+Domain Reload Profiling:
+	ReloadAssembly (573ms)
+		BeginReloadAssembly (96ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (0ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (1ms)
+		EndReloadAssembly (396ms)
+			LoadAssemblies (87ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (100ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (18ms)
+			SetupLoadedEditorAssemblies (181ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (88ms)
+				BeforeProcessingInitializeOnLoad (11ms)
+				ProcessInitializeOnLoadAttributes (56ms)
+				ProcessInitializeOnLoadMethodAttributes (21ms)
+				AfterProcessingInitializeOnLoad (0ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (0ms)
+Platform modules already initialized, skipping
+Registering precompiled user dll's ...
+Registered in 0.012203 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 89.45 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.423 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1425ms)
+		BeginReloadAssembly (145ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (4ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (15ms)
+		EndReloadAssembly (1200ms)
+			LoadAssemblies (154ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (259ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (38ms)
+			SetupLoadedEditorAssemblies (676ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (90ms)
+				BeforeProcessingInitializeOnLoad (156ms)
+				ProcessInitializeOnLoadAttributes (277ms)
+				ProcessInitializeOnLoadMethodAttributes (126ms)
+				AfterProcessingInitializeOnLoad (23ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (2ms)
+Platform modules already initialized, skipping
+========================================================================
+Worker process is ready to serve import requests
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Refreshing native plugins compatible for Editor in 1.00 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4259 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 167.4 MB.
+System memory in use after: 167.5 MB.
+
+Unloading 62 unused Assets to reduce memory usage. Loaded Objects now: 4662.
+Total: 6.129500 ms (FindLiveObjects: 0.315100 ms CreateObjectMapping: 0.136800 ms MarkObjects: 5.590800 ms  DeleteObjects: 0.086300 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  path: Assets/UI/StoreIcon.png
+  artifactKey: Guid(15faec96c86a9c3478ca147ec0bd579a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UI/StoreIcon.png using Guid(15faec96c86a9c3478ca147ec0bd579a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '826f23ecc7b9f7c3f0bd1332107e092d') in 0.060415 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 169.903495 seconds.
+  path: Assets/Scenes/Main.unity
+  artifactKey: Guid(678d462d33ebdd7419400a9476bf6759) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Main.unity using Guid(678d462d33ebdd7419400a9476bf6759) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'feaf9709b9b1a21e1acf3cbec9fc8785') in 0.002989 seconds 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.011727 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.92 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.272 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1272ms)
+		BeginReloadAssembly (161ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (4ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (36ms)
+		EndReloadAssembly (1032ms)
+			LoadAssemblies (159ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (236ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (30ms)
+			SetupLoadedEditorAssemblies (499ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (3ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (1ms)
+				BeforeProcessingInitializeOnLoad (147ms)
+				ProcessInitializeOnLoadAttributes (269ms)
+				ProcessInitializeOnLoadMethodAttributes (54ms)
+				AfterProcessingInitializeOnLoad (23ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (34ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.93 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4094 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 158.8 MB.
+System memory in use after: 159.0 MB.
+
+Unloading 53 unused Assets to reduce memory usage. Loaded Objects now: 4668.
+Total: 6.681100 ms (FindLiveObjects: 0.360600 ms CreateObjectMapping: 0.193200 ms MarkObjects: 6.073400 ms  DeleteObjects: 0.053300 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.011578 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 1.06 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.265 seconds
+Domain Reload Profiling:
+	ReloadAssembly (1265ms)
+		BeginReloadAssembly (153ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (4ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (32ms)
+		EndReloadAssembly (1029ms)
+			LoadAssemblies (157ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (224ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (30ms)
+			SetupLoadedEditorAssemblies (512ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (3ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (1ms)
+				BeforeProcessingInitializeOnLoad (156ms)
+				ProcessInitializeOnLoadAttributes (278ms)
+				ProcessInitializeOnLoadMethodAttributes (51ms)
+				AfterProcessingInitializeOnLoad (21ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (32ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.94 ms, found 2 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4094 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 158.9 MB.
+System memory in use after: 159.1 MB.
+
+Unloading 53 unused Assets to reduce memory usage. Loaded Objects now: 4671.
+Total: 6.584200 ms (FindLiveObjects: 0.293100 ms CreateObjectMapping: 0.103200 ms MarkObjects: 6.135100 ms  DeleteObjects: 0.052100 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 294.431448 seconds.
+  path: Assets/Textures/BinAlbedo.tif
+  artifactKey: Guid(fe0496be663f7e149ab9389723ce1141) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/BinAlbedo.tif using Guid(fe0496be663f7e149ab9389723ce1141) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '74c4187343f03375e73bc630981760af') in 0.048883 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000159 seconds.
+  path: Assets/Textures/PlasterAlbedo.tif
+  artifactKey: Guid(52c4c3602ceb4884e8b33d664fd6e678) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/PlasterAlbedo.tif using Guid(52c4c3602ceb4884e8b33d664fd6e678) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ab50ada4c5e622a3e7b6d3af570929d6') in 0.007409 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000117 seconds.
+  path: Assets/Textures/BinNightAlbedo.tif
+  artifactKey: Guid(cd5856d490ea72f4f96160adef8dd930) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/BinNightAlbedo.tif using Guid(cd5856d490ea72f4f96160adef8dd930) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1fc01a3fb9ea25983dce988883740666') in 0.007203 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000124 seconds.
+  path: Assets/Textures/DogNightAlbedo.tif
+  artifactKey: Guid(e78adddc40757eb45b2d587e24e027bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/DogNightAlbedo.tif using Guid(e78adddc40757eb45b2d587e24e027bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5c82dd148d042bd752abca25da444128') in 0.007300 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000128 seconds.
+  path: Assets/Textures/Star.png
+  artifactKey: Guid(9177a9223d76cdc42ba1bd8045bbc2ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Star.png using Guid(9177a9223d76cdc42ba1bd8045bbc2ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0317c1641a76f6f03a08d449708f06f6') in 0.006481 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000120 seconds.
+  path: Assets/Textures/FishboneAlbedo.tif
+  artifactKey: Guid(2fa82f6f969d763429157fe51f817a72) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/FishboneAlbedo.tif using Guid(2fa82f6f969d763429157fe51f817a72) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a41c93cfb7ef93ffa15c378478f613c6') in 0.009520 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000132 seconds.
+  path: Assets/Textures/SlatsAlbedo.tif
+  artifactKey: Guid(fa5a8fc362c346548982ad762f0c9fd7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/SlatsAlbedo.tif using Guid(fa5a8fc362c346548982ad762f0c9fd7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3278757a48584f3a09a06b5e04334fe3') in 0.006666 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000146 seconds.
+  path: Assets/Textures/ManHoleAlbedo.tif
+  artifactKey: Guid(fc9b49cf56a506744b8dc20ea99c9fef) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/ManHoleAlbedo.tif using Guid(fc9b49cf56a506744b8dc20ea99c9fef) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6b1921aca5c6e994bb142b2d9f457433') in 0.006933 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000121 seconds.
+  path: Assets/Textures/CorrugatedMetalAlbedo.tif
+  artifactKey: Guid(6a31c5f9148e2ff4ea200e2ec3b4b1dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/CorrugatedMetalAlbedo.tif using Guid(6a31c5f9148e2ff4ea200e2ec3b4b1dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e89223599bc342b7741eabbab6071103') in 0.007286 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000119 seconds.
+  path: Assets/Textures/Car01Albedo.tif
+  artifactKey: Guid(c83acac26e89c0d4db877bae8451c329) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Car01Albedo.tif using Guid(c83acac26e89c0d4db877bae8451c329) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f056ca382660789f74108b34aa619be6') in 0.011968 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000131 seconds.
+  path: Assets/Textures/SkipAlbedo.tif
+  artifactKey: Guid(63d49630fac087f45a20451e73dc7aad) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/SkipAlbedo.tif using Guid(63d49630fac087f45a20451e73dc7aad) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd8da20245b4c000e3f0fd76c20294567') in 0.006704 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000113 seconds.
+  path: Assets/Textures/LightGlowSquareAlbedo.tif
+  artifactKey: Guid(87ddb59e82d8e444aa3a2026f5c87959) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/LightGlowSquareAlbedo.tif using Guid(87ddb59e82d8e444aa3a2026f5c87959) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9a86bd72f5b17efaa689e77e0b9b614c') in 0.007358 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000128 seconds.
+  path: Assets/Textures/StoneWallAlbedo.tif
+  artifactKey: Guid(c43add2f087eaaf4dabfede3fd244dc8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/StoneWallAlbedo.tif using Guid(c43add2f087eaaf4dabfede3fd244dc8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd1e23d3999a5e5f4cd09244774006546') in 0.009468 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000134 seconds.
+  path: Assets/Textures/BrickWallAlbedo.tif
+  artifactKey: Guid(7fcdbeddb841bb245933f8a3567aca75) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/BrickWallAlbedo.tif using Guid(7fcdbeddb841bb245933f8a3567aca75) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ef8091a69b74bea1d9600565f881a73e') in 0.006693 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000133 seconds.
+  path: Assets/Textures/SmokePuff.png
+  artifactKey: Guid(e5e32cad9e5d2c249a4a959886b64650) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/SmokePuff.png using Guid(e5e32cad9e5d2c249a4a959886b64650) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7f6ee826f76bb16c5b01afa8132f3e0a') in 0.012078 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000140 seconds.
+  path: Assets/Textures/TreeBranchAlbedo.png
+  artifactKey: Guid(8508a626a3eef6146867ac6890f2e865) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/TreeBranchAlbedo.png using Guid(8508a626a3eef6146867ac6890f2e865) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '13e90c2cb20036525b698d1013ea01a9') in 0.006969 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000109 seconds.
+  path: Assets/Textures/WarningLightAlbedo.tif
+  artifactKey: Guid(5e869e49c48392941a86999cef370ecf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/WarningLightAlbedo.tif using Guid(5e869e49c48392941a86999cef370ecf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dd50db7a324996c9fd89041d2e236e59') in 0.008360 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000138 seconds.
+  path: Assets/Textures/BinBagsAlbedo.tif
+  artifactKey: Guid(7d98d8849abd5f541a329153b6b8aac7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/BinBagsAlbedo.tif using Guid(7d98d8849abd5f541a329153b6b8aac7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '839a44e258a16357674d8bd6c5a16a22') in 0.007144 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000150 seconds.
+  path: Assets/Textures/RubbishAlbedo.tif
+  artifactKey: Guid(6336c4a6c52726d4b8aa9810b8b76ef7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/RubbishAlbedo.tif using Guid(6336c4a6c52726d4b8aa9810b8b76ef7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2fe06f936e87c6aefd4d1b1444be19c4') in 0.010919 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000121 seconds.
+  path: Assets/Textures/Car02Albedo.tif
+  artifactKey: Guid(ad9b4d3f2df395b4fb7ad98e98d4acdf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Car02Albedo.tif using Guid(ad9b4d3f2df395b4fb7ad98e98d4acdf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8326f7dfa6b6166f1b07dcca6921a883') in 0.007383 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000121 seconds.
+  path: Assets/Textures/MagnetSparks.png
+  artifactKey: Guid(0851060e94bd44c4abf6881ea1eb7e63) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/MagnetSparks.png using Guid(0851060e94bd44c4abf6881ea1eb7e63) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2d26a0339ca51f4c8f10c3bed8c17e77') in 0.006766 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000136 seconds.
+  path: Assets/Textures/HeartParticle.png
+  artifactKey: Guid(4bf6eca9484ab4845a4b5a0ebb121a42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/HeartParticle.png using Guid(4bf6eca9484ab4845a4b5a0ebb121a42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '075db993aef91b64e5611957cab3a751') in 0.006659 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000127 seconds.
+  path: Assets/Textures/PipeAlbedo.tif
+  artifactKey: Guid(bdab1ed0d99f3854c867ed4cedd1919e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/PipeAlbedo.tif using Guid(bdab1ed0d99f3854c867ed4cedd1919e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '10341450b8ffc1f207b11180f03a25ea') in 0.007450 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000136 seconds.
+  path: Assets/Textures/PartyHatBowtieAlbedo.tif
+  artifactKey: Guid(cc2583299b79c944aace43dddff619e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/PartyHatBowtieAlbedo.tif using Guid(cc2583299b79c944aace43dddff619e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2fa28045a7c91ebe1ea25c41d2c07689') in 0.007091 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000118 seconds.
+  path: Assets/Textures/Puff.png
+  artifactKey: Guid(ca41f2755ffcd5d4d830c7148395d7e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Puff.png using Guid(ca41f2755ffcd5d4d830c7148395d7e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3e624efa43526c2d421738f7cb2af00c') in 0.007698 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000124 seconds.
+  path: Assets/Textures/BlobShadow.png
+  artifactKey: Guid(d7581ae65f6321447a66ee3ae24fe8a1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/BlobShadow.png using Guid(d7581ae65f6321447a66ee3ae24fe8a1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1cc24ad7a9ab09faf54f1192ae3f109e') in 0.007652 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000125 seconds.
+  path: Assets/Textures/LightPoolAlbedo.tif
+  artifactKey: Guid(7188446976148db4881a1b85e0b24069) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/LightPoolAlbedo.tif using Guid(7188446976148db4881a1b85e0b24069) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0b7e09eeee6f357531adb3f3524f53b5') in 0.006491 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000122 seconds.
+  path: Assets/Textures/StarAlbedo.png
+  artifactKey: Guid(c4e51a680b56fef479802abff3327a9f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/StarAlbedo.png using Guid(c4e51a680b56fef479802abff3327a9f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f36f369cba647146308ef6677ff143af') in 0.008528 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000132 seconds.
+  path: Assets/Textures/RacoonAlbedo.tif
+  artifactKey: Guid(2b9bb72d71c46cc42b3e8acb15fe2517) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/RacoonAlbedo.tif using Guid(2b9bb72d71c46cc42b3e8acb15fe2517) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6a4e40225ce0d19d008b26819d4784c0') in 0.008371 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000142 seconds.
+  path: Assets/Textures/MagnetAlbedo.tif
+  artifactKey: Guid(903864306f822dc41a985983a1a6c935) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/MagnetAlbedo.tif using Guid(903864306f822dc41a985983a1a6c935) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fa57c1e49ef4bb2892cf89c032f694ff') in 0.006418 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000133 seconds.
+  path: Assets/Textures/Grad.tif
+  artifactKey: Guid(6c875674e43d8234e92c72134a251859) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Grad.tif using Guid(6c875674e43d8234e92c72134a251859) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '85a94f974abf31b026e3a30a0415428b') in 0.006322 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000117 seconds.
+  path: Assets/Textures/Particle01.png
+  artifactKey: Guid(c9414c650f62e5e409ece9f19b6fceed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Particle01.png using Guid(c9414c650f62e5e409ece9f19b6fceed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0fed63e34acfd3b6564bcdc50208f18e') in 0.006767 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000136 seconds.
+  path: Assets/Textures/GrassGradientAlbedo.tif
+  artifactKey: Guid(9b5fc9870b4d1554f88f54e74a5fbf3f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/GrassGradientAlbedo.tif using Guid(9b5fc9870b4d1554f88f54e74a5fbf3f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '50474f807e8ec4abd58329b82b922ed3') in 0.006907 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000122 seconds.
+  path: Assets/Textures/CloverAlbedo.tif
+  artifactKey: Guid(c12354f1a96957347a94c432664d8032) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/CloverAlbedo.tif using Guid(c12354f1a96957347a94c432664d8032) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '232bca35d8a897f8781cbd76191bb4d4') in 0.008909 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000117 seconds.
+  path: Assets/Textures/DogAlbedo.tif
+  artifactKey: Guid(6cf912fd861e20c41a5f98f4aa5edb95) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/DogAlbedo.tif using Guid(6cf912fd861e20c41a5f98f4aa5edb95) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '65ccb3b5d7d228b446cd4e5271a6dbc1') in 0.008342 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000134 seconds.
+  path: Assets/Textures/MultiplierParticle.png
+  artifactKey: Guid(62daab0b219b41440b5dd19d5765777d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/MultiplierParticle.png using Guid(62daab0b219b41440b5dd19d5765777d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8c037feb94aad50dd49c5bc7c821085e') in 0.005938 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000111 seconds.
+  path: Assets/Textures/WheelyBinAlbedo.tif
+  artifactKey: Guid(fa7e3ccbd9a948748b3c7e74fc803e5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/WheelyBinAlbedo.tif using Guid(fa7e3ccbd9a948748b3c7e74fc803e5b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b22ba6a2c59cf89e8ce9585a3da63c6c') in 0.007151 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000130 seconds.
+  path: Assets/Textures/CatAlbedo.tif
+  artifactKey: Guid(1dde8fb2f7d6df74a84e5967afe3417a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/CatAlbedo.tif using Guid(1dde8fb2f7d6df74a84e5967afe3417a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b34c120a66be5e8b97929bf9d452c5fd') in 0.008451 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000121 seconds.
+  path: Assets/Textures/HeartAlbedo.tif
+  artifactKey: Guid(3b2844672526cf44b94488bc362ee515) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/HeartAlbedo.tif using Guid(3b2844672526cf44b94488bc362ee515) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1fed3d489043fa6cb406fc2679239ddd') in 0.006732 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000117 seconds.
+  path: Assets/Textures/SardinesGoldAlbedo.tif
+  artifactKey: Guid(9b247b10b9eefbf4fa756d7b29511bce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/SardinesGoldAlbedo.tif using Guid(9b247b10b9eefbf4fa756d7b29511bce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8fcb26d4729dde763b770072027a82eb') in 0.006914 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000122 seconds.
+  path: Assets/Textures/DumpsterAlbedo.tif
+  artifactKey: Guid(a4d34a3bbaf4fee48a79af8df924ce78) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/DumpsterAlbedo.tif using Guid(a4d34a3bbaf4fee48a79af8df924ce78) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6629c70ea41f2cf9b627a2c3716f498f') in 0.006782 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000137 seconds.
+  path: Assets/Textures/WashingLineClothesAlbedo.png
+  artifactKey: Guid(9baf6e72cc9bd7b4293830149cc335fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/WashingLineClothesAlbedo.png using Guid(9baf6e72cc9bd7b4293830149cc335fe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'af3f5a5f18fa86fd7923a4f05cdd8875') in 0.007074 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000120 seconds.
+  path: Assets/Textures/ConstructionWorkerAlbedo.tif
+  artifactKey: Guid(601e436493183e74b96c11ccc0775fe0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/ConstructionWorkerAlbedo.tif using Guid(601e436493183e74b96c11ccc0775fe0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fed3cc47389377e3b4cc2a747c5cc26b') in 0.008051 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000122 seconds.
+  path: Assets/Textures/RatNightAlbedo.tif
+  artifactKey: Guid(0e5001bc94455964a9abc613d3e1604b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/RatNightAlbedo.tif using Guid(0e5001bc94455964a9abc613d3e1604b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9c2c81086b865fc5e52e05c2c7cd7c8c') in 0.008996 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000138 seconds.
+  path: Assets/Textures/RatAlbedo.tif
+  artifactKey: Guid(25293e058eb614f489870528ad08d334) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/RatAlbedo.tif using Guid(25293e058eb614f489870528ad08d334) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd403d3e0c6a2fbedf483c885fc3ed07e') in 0.006991 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000119 seconds.
+  path: Assets/Textures/Sparkle.png
+  artifactKey: Guid(910fb746fee11e6459726c1fc099d2de) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Sparkle.png using Guid(910fb746fee11e6459726c1fc099d2de) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bcb3b6a30528012852c714a65644954c') in 0.006486 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 2.810869 seconds.
+  path: Assets/Tutorial/Tutorial.asset
+  artifactKey: Guid(d2594127ff496284399060a56ff8ad68) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tutorial/Tutorial.asset using Guid(d2594127ff496284399060a56ff8ad68) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '712190618d56e70a7273a40d057a7577') in 0.018124 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 2.050941 seconds.
+  path: Assets/UI/Logo.png
+  artifactKey: Guid(3400b92beb9f77c4e919dbdb39e9ec8c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UI/Logo.png using Guid(3400b92beb9f77c4e919dbdb39e9ec8c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '29d4a34e177bd8c3f2689395d80cd2e9') in 0.033720 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000155 seconds.
+  path: Assets/UI/UIBorderTransparent.png
+  artifactKey: Guid(05c08d2d951f33243b9b36a3d6b46f29) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UI/UIBorderTransparent.png using Guid(05c08d2d951f33243b9b36a3d6b46f29) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5f184edde873158af0a4f4f9760b75b8') in 0.008392 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000119 seconds.
+  path: Assets/UI/UISpritesheet.png
+  artifactKey: Guid(e1a536f74c7ef384a8d7132148ace0c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UI/UISpritesheet.png using Guid(e1a536f74c7ef384a8d7132148ace0c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ff8c43b44d54f10cf047fe0db9fd99c6') in 0.124285 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000149 seconds.
+  path: Assets/UI/Unity.png
+  artifactKey: Guid(b00f2daa228ec6c408a10403e8c2552b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UI/Unity.png using Guid(b00f2daa228ec6c408a10403e8c2552b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8b84710a5c1a8aab3c9110c81a9e5493') in 0.015241 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 14.297610 seconds.
+  path: Assets/RenderingPipeline.asset
+  artifactKey: Guid(ccdbdba252991284fa9a2e2dc349537d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/RenderingPipeline.asset using Guid(ccdbdba252991284fa9a2e2dc349537d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5016e2ebd1fd45fc44e86ed15f380578') in 0.004094 seconds 
+========================================================================
+Received Import Request.
+  Time since last request: 0.000131 seconds.
+  path: Assets/UIRenderer.asset
+  artifactKey: Guid(45e4c9a2a5aaef0409ca1edd4a368fc6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UIRenderer.asset using Guid(45e4c9a2a5aaef0409ca1edd4a368fc6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bbec13ac26b416191db2a3e7d50564f5') in 0.009213 seconds 
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file

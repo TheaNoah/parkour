@@ -1,0 +1,4 @@
+repository "Endless Runner - Sample Game@ssl://asset_store_organization@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
